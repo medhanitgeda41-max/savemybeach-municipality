@@ -1,8 +1,0 @@
-{ "note": "Written by hand from measured results. Never put a number here that was not measured. See docs/TESTING_REPORT.md", "measured": "2026-12-18",
-  "rows": [
-    { "en": "Waste type accuracy on beach photos", "ar": "دقة تصنيف النفايات على صور الشاطئ", "value": "not evaluated" },
-    { "en": "Dangerous items found (recall)", "ar": "نسبة اكتشاف المواد الخطرة", "value": "not evaluated" },
-    { "en": "Dangerous items wrongly called ordinary", "ar": "مواد خطرة اعتُبرت عادية خطأً", "value": "not evaluated" },
-    { "en": "Edited copies of a photo recognised (150 photos, 13 edits each)", "ar": "نسخ معدلة تم التعرف عليها (150 صورة، 13 تعديلاً)", "value": "96.3%" },
-    { "en": "Different photos wrongly called copies (800 photos)", "ar": "صور مختلفة اعتُبرت نسخاً خطأً (800 صورة)", "value": "0.25%" }
-  ] }
